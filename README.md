@@ -12,7 +12,8 @@
 </p>
 
 <p align="center"><img src="docs/screenshot.png" alt="NudgeReplay screenshot" width="900"><br>
-<sub>Thumbnails in the screenshot are illustrations, not real recordings.</sub></p>
+<img src="docs/screenshot-repair.png" alt="Repair video tab" width="900"><br>
+<sub>Thumbnails in the screenshots are illustrations, not real recordings.</sub></p>
 
 Back in the MSN Messenger days (2005–2012) many of us recorded webcam chats with
 **MSN Webcam Recorder**. Those files — `.ml20`, `.udp` and `.vc` — can't be opened by
@@ -65,7 +66,8 @@ No installation needed. Windows 10 and 11 (64-bit).
 
 ## Is it safe?
 
-NudgeReplay works 100% offline and never sends your recordings anywhere.
+NudgeReplay works 100% offline and never sends your recordings anywhere
+([privacy policy](PRIVACY.md)).
 Every release is scanned on VirusTotal:
 
 | File | SHA-256 | Scan |
