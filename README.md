@@ -63,6 +63,18 @@ No installation needed. Windows 10 and 11 (64-bit).
    For videos that are already MP4/AVI/…, open the **Repair video** tab: choose the video,
    **Analyze**, look at the frozen pictures found, then **Repair and save**.
 
+## Is it safe?
+
+NudgeReplay works 100% offline and never sends your recordings anywhere.
+Every release is scanned on VirusTotal:
+
+| File | SHA-256 | Scan |
+|---|---|---|
+| `NudgeReplay-1.0.0-windows-x64.zip` | `4da0599d17f17be7e6468aa9b668f289aef34b765a1905ccd8b930218ba2497d` | [VirusTotal report](https://www.virustotal.com/gui/file/4da0599d17f17be7e6468aa9b668f289aef34b765a1905ccd8b930218ba2497d) |
+
+The app is not code-signed yet, so Windows SmartScreen may warn you the first time:
+click **More info → Run anyway**.
+
 ## Support the project
 
 NudgeReplay is free and always will be. If it brought some memories back to life, you can
