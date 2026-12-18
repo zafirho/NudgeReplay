@@ -70,7 +70,7 @@ Every release is scanned on VirusTotal:
 
 | File | SHA-256 | Scan |
 |---|---|---|
-| `NudgeReplay-1.0.0-windows-x64.zip` | `4da0599d17f17be7e6468aa9b668f289aef34b765a1905ccd8b930218ba2497d` | [VirusTotal report](https://www.virustotal.com/gui/file/4da0599d17f17be7e6468aa9b668f289aef34b765a1905ccd8b930218ba2497d) |
+| `NudgeReplay-1.0.0-windows-x64.zip` | `4da0599d17f17be7e6468aa9b668f289aef34b765a1905ccd8b930218ba2497d` | [VirusTotal report](https://www.virustotal.com/gui/file/4da0599d17f17be7e6468aa9b668f289aef34b765a1905ccd8b930218ba2497d) — 0 detections (Dec 2026) |
 
 The app is not code-signed yet, so Windows SmartScreen may warn you the first time:
 click **More info → Run anyway**.
