@@ -1,0 +1,30 @@
+NudgeReplay - Freeware License
+Copyright (c) 2026 zafirho. All rights reserved.
+
+NudgeReplay ("the Software") is freeware. You may:
+  - download, install and use the Software free of charge, for personal or commercial use;
+  - copy and redistribute the original, unmodified distribution package free of charge,
+    provided that this license and the included notices are kept.
+
+You may not:
+  - sell the Software or include it in a product or service that is sold;
+  - modify, decompile, disassemble or reverse engineer the Software, except where
+    applicable law expressly permits it;
+  - remove or alter copyright notices, this license or the third-party notices.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED,
+INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR
+PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES
+OR OTHER LIABILITY ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+Always keep a copy of your original recordings.
+
+Third-party components keep their own licenses, which this license does not change:
+  - ffmpeg.exe is FFmpeg, licensed under the GNU GPL version 3, distributed as a separate
+    program together with NudgeReplay. Its corresponding source code is published with every
+    release (see THIRD_PARTY_NOTICES.md; license text in GPL-3.0.txt). You may use, modify and redistribute ffmpeg.exe
+    under the terms of the GPL.
+  - NudgeReplay.exe contains open-source libraries under the MIT, Apache-2.0 and similar
+    licenses, listed with their texts in THIRD_PARTY_LICENSES.txt.
+
+MSN and Messenger are trademarks of Microsoft Corporation. NudgeReplay is an independent
+project, not affiliated with or endorsed by Microsoft.
