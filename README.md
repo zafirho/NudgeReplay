@@ -57,6 +57,8 @@ No installation needed. Windows 10 and 11 (64-bit).
 2. Click a card to see details and a preview. As in File Explorer, you can move between
    cards with the arrow keys, Home/End and Page Up/Down, or type the first letters of a name
    to jump to it; Space ticks the card, Enter opens the converted MP4.
+   The **search box** (Ctrl+F) shows only the files whose name contains what you type;
+   wildcards work as in File Explorer (`claudio*.vc`, `2009-0?-*`).
 3. Click **Convert all** (or tick some cards and use **Convert selected**).
    The MP4 files are saved next to the originals, or in the folder you choose under **Output**.
 4. Frozen frames: tick **Repair frozen frames** to fix them during conversion, or click
