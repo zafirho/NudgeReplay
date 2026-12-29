@@ -7,6 +7,7 @@
 <code>.ml20</code> · <code>.vc</code> · <code>.udp</code> → MP4</p>
 
 <p align="center">
+  <a href="https://apps.microsoft.com/detail/9NSND1H7BHTX?cid=github"><img src="https://img.shields.io/badge/Microsoft%20Store-Get%20the%20app-0078d4?style=for-the-badge" alt="Get NudgeReplay from the Microsoft Store"></a>
   <a href="../../releases/latest"><img src="https://img.shields.io/github/v/release/zafirho/NudgeReplay?label=download&style=for-the-badge&color=0078d4" alt="Download"></a>
   <a href="https://ko-fi.com/zafirho"><img src="https://img.shields.io/badge/Ko--fi-Buy%20me%20a%20coffee-ff5e5b?logo=ko-fi&logoColor=white&style=for-the-badge" alt="Support me on Ko-fi"></a>
 </p>
@@ -30,12 +31,13 @@ keep and share.
 ## Features
 
 - Converts **.ml20** and **.udp** (Mimic codec) and **.vc** (WMV3 video + Siren audio, with sound)
-- Recovers damaged recordings: skips lost packets, orphaned frames and corrupted chunks
-  instead of producing black squares or stopping halfway
+- Recovers what it can from damaged recordings: skips lost packets, orphaned frames and
+  corrupted chunks instead of stopping halfway
 - **Frozen-frame repair**: finds frames stuck on an earlier picture (a common defect of
   webcam recordings of that era) and rebuilds them from the frames around them with optical flow.
   Use it while converting, or on any other video (MP4, AVI, MKV, MOV, WMV, …) in the
-  **Repair video** tab; the original audio is kept
+  **Repair video** tab; the original audio is kept. It is optional and can mistake a normal
+  frame for a frozen one, so compare the result with the original
 - Thumbnails and a 5-second animated preview of every recording before converting
 - Batch conversion of hundreds of files, smooth even with very large lists
 - Remembers your list between sessions
@@ -44,11 +46,14 @@ keep and share.
 
 ## Download
 
-Get the latest `NudgeReplay-…-windows-x64.zip` from the
-[**Releases**](../../releases) page, unzip it anywhere and run `NudgeReplay.exe`.
-No installation needed. Windows 10 and 11 (64-bit).
+**[Get NudgeReplay from the Microsoft Store](https://apps.microsoft.com/detail/9NSND1H7BHTX?cid=github)** (Windows 10 and 11, 64-bit): free,
+installed and updated by the Store.
 
-> **"Windows protected your PC"?** The app is not code-signed yet, so Windows SmartScreen
+**Prefer a portable version?** Get the latest `NudgeReplay-…-windows-x64.zip` from the
+[**Releases**](../../releases) page, unzip it anywhere and run `NudgeReplay.exe`.
+No installation needed.
+
+> **"Windows protected your PC"?** The zip version is not code-signed yet, so Windows SmartScreen
 > may warn you the first time. Click **More info → Run anyway**.
 
 ## How to use
@@ -76,7 +81,7 @@ Every release is scanned on VirusTotal:
 |---|---|---|
 | `NudgeReplay-1.0.0-windows-x64.zip` | `4da0599d17f17be7e6468aa9b668f289aef34b765a1905ccd8b930218ba2497d` | [VirusTotal report](https://www.virustotal.com/gui/file/4da0599d17f17be7e6468aa9b668f289aef34b765a1905ccd8b930218ba2497d) — 0 detections (Dec 2026) |
 
-The app is not code-signed yet, so Windows SmartScreen may warn you the first time:
+The zip version is not code-signed yet, so Windows SmartScreen may warn you the first time:
 click **More info → Run anyway**.
 
 ## Support the project
@@ -108,14 +113,16 @@ MSN and Messenger are trademarks of Microsoft Corporation.
 > È un progetto nato dal cuore, sviluppato con l'aiuto di Claude e con tanta passione.
 
 NudgeReplay converte in MP4 le registrazioni webcam fatte con MSN Webcam Recorder
-(`.ml20`, `.udp`, `.vc`). Scarica lo zip dalla pagina **Releases**, estrailo e avvia
-`NudgeReplay.exe`. La lingua dell'interfaccia si cambia in alto a destra. Tutto avviene
+(`.ml20`, `.udp`, `.vc`). Installala gratis dal
+**[Microsoft Store](https://apps.microsoft.com/detail/9NSND1H7BHTX?cid=github)**, oppure scarica lo zip dalla pagina
+**Releases**, estrailo e avvia `NudgeReplay.exe`. La lingua dell'interfaccia si cambia in alto a destra. Tutto avviene
 sul tuo computer, senza connessione.
 
 Include la **riparazione dei frame fissi** (frame bloccati su un'immagine precedente,
 difetto tipico delle webcam dell'epoca): attivala durante la conversione con
 **Ripara frame fissi**, oppure usa la scheda **Ripara video** per qualsiasi video
-già esistente (MP4, AVI, MKV, MOV, WMV…). L'audio originale viene mantenuto.
+già esistente (MP4, AVI, MKV, MOV, WMV…). L'audio originale viene mantenuto. È facoltativa
+e può scambiare un fotogramma normale per uno fisso: confronta il risultato con l'originale.
 
 NudgeReplay è gratuito. Se ti ha restituito qualche ricordo, puoi offrirmi un caffè su
 **[ko-fi.com/zafirho](https://ko-fi.com/zafirho)** ☕
